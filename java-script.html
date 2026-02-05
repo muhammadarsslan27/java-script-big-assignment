@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+ q:1 JavaScript kya hai? Iski definition likhein aur batayein ke web development mein iska role kya
+hai.
+Ans: java script ek programing language hai jo web site ko dinamic or is may fucntionalinty dalti hai 
+iska definition yehe k 
+1. singule click per action kerva sektay hai 
+2. form submit kerva sektay hai 
+3. page bagher reload kervai data upload ker sektay hay 
+4. api say data call ker sektay hai 
+5. user say intrection le sakte hai
+
+Q2. Variable kya hota hai? JavaScript mein variables kyun use kiye jaate hain?
+Ans: variable ek box ki terhan hota hay jis may hum data ko store kertay hai 
+JavaScript mein variables is liye use kertay hai q k data ko store kerta hai ,
+data ko change bhi kerta hay , use bhi kerta hay or data ko fix bhi kerta hay.
+
+Q3. JavaScript mein var, let aur const ka difference likhein.
+Ans: java script may three types k variablers hay 
+var ,let ,const.
+
+VAR 
+    sab se pehlay var  purana method hay data store kenay ka 
+    or same name ka dusra variable bhi bana sekta hay ye iska nuksaan hay 
+    ex
+    var city = "SUKKUR",    
+    
+LET 
+   ye modren or most use hota hay 
+   is may value change hoskty hay lekin variable change nahi hi sekta ye iski khasiat hay 
+   ex
+     let class = 12;
+     class = 10;
+     
+  CONST
+       ye nahi value ko change kerta hay or nahi variable ko change kerta hay
+       safe or modren tarika hay .
+       ex 
+          const city = "sukkur";
+          city = "karachi"; // Error  
+
+Q4.Data type kya hoti hai? JavaScript ki any four data types example ke sath likhein.
+Ans:  data type bata hay k variable k under data kis kisam ka hay 
+there are many types of data type but hear expaln four data types 
+
+peramitive 
+     sitrng ""
+     ye woo data type hay jis may hum coai bhi name likh sektay hay 
+     ex 
+         "ali" ,"sukkur" , "pakistan"
+
+         big int is ,may hum big amount ,may number likh sektay hay
+
+         ex 
+            07363534,83735464.bs656r5du6
+
+ NON PERAMITIVE 
+             object 
+                    ye wo data type hay jis may hum maltipel values pute kertay hany 
+                    numbear series form may
+     ex
+
+                    1,ali
+                    2, ahmad
+                    3, umar
+
+array
+                    ye wo data type hay jis may hum maltipel values pute kertay hany 
+                    indeax series form may
+
+      ex              
+                    0,ali
+                    1, ahmad
+                    2, umar   
+                    
+Q5.Primitive aur Non-Primitive data types mein difference likhein.
+  
+Ans: peramitive                                       non peramitive
+       ye simpel singule valu ko store kerta hay || ye multipel vaues ko store kerta hay 
+                                                 ||   or ise kahin bhi call ker sekte hat 
+
+Q6. Operators kya hotay hain? JavaScript ke any three operators example ke sath likhein.
+  operator wo saymbol hay jo values ko perat kertay hay jese k subtract, miltyplai,add,compar 
+
+  1 operator 
+  Arthamatic operator 
+  + adition   let x= 8 ( x+3) Ans 11
+  -sidtraction   let x= 8 ( x-3) ans 5
+  *multiplication   let x= 8 ( x*3)  ans 24
+  /division   let x= 8 ( x/4) ans 2
+
+
+ 2 assign operator
+  = += -= *= /=
+Example:
+let x = 5;
+x += 5; // x = 10
+
+comparision operators
+==,>==,<==,===,!==,==!
+ example
+5 === "5" // false
+5 == "5" // true
+
+
+Q7. Assignment operator (=) aur comparison operators (==, ===) mein difference likhein.
+Ans: (=) ye variable ki valu ko represent kerta hay . 
+     (==) ye two values ko compair kerta hay
+     (===) ye values k sath data type bhi compear kerta hay jese "12"===12 Ans fals 
+                                                                  12===12 Ans true 
+
+ Q8. if else statement kya hoti hai? Ek simple example likhein.
+ Ans : kisi bhi value k halat per decision lene k liye use hota hay 
+ jese. agar ye hoto to ye karo  warna ,woo  karo 
+
+  ex 
+    let age = 21;
+    if (age>=18) {
+    DOCUMAN.WRITE ("you can get marig ")}
+
+
+    if else
+let age = 16;
+if (age >= 18) {
+console.log("you can get marig");
+} else {
+console.log("sorry you canot get marig take rest");
+}
+
+
+Q9.switch case statement kya hoti hai? break ka role explain karein.
+Ans: swithc case may hum ek hi variable k under multipel valuse ko check kertay hay 
+jis may hum kisi spacific numbar ki madat say vakue ko output may call ker sakte hai .
+or is my break ka role ye hay k cases ko break kerta hay case 1,case 2 , case 3,
+
+
+Q10.if else aur switch case ka comparison likhein (kam az kam 2 points).
+Ans:
+         if/else                        ||       switch case 
+.ye doo values k dermian decision kerta ||   .ye ek hi variable se  multipel valuse check kerta hai,
+hay k jese ye sahi hay too ye kerlo     ||   . ye sirf equal type k cases ko chek kerta hay 
+verna woo kerlo                         ||
+. ye mutipel operators ko istsmal kerta ||
+hai
+
+   ===============================20 Questions (Practice / Assignment)==========================
+   
+1. For loop ka syntax likho aur example do.
+ Ans:   for (initialization; condition; increment/decrement)
+ EX
+          { for( let a = 1 ; a <=5; a++)
+           consol.log (a);} 
+
+2. While loop ka difference for loop se explain karo.   
+Ans :    for loop                   ||        while loop
+ *jab hamy pata ho k values kitni   ||*iska waasta sirf condition se hota hay true ya false
+ bar chalenga                       ||  ye value dohrane per dipend nahi kerta 
+* start or increas condition ek he  ||*Start aur increase alag alag likhna parta hai
+line may hote hay                   ||
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   -->
+</body>
+</html>
