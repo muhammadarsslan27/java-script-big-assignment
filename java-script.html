@@ -165,23 +165,100 @@ Ans :    for loop                   ||        while loop
 * start or increas condition ek he  ||*Start aur increase alag alag likhna parta hai
 line may hote hay                   ||
    
+ Q3 Do…while loop ka example do jisme kam se kam ek baar print ho
+ Ans: Do while teb use hota hai jub code ko  kum say kum ek mertaba value printe kerwana ho chahe codition fals ho 
+ 
+ Ex 
+    let b= 1
+   Do {
+       console.loge ("b");
+
+       b++;
+    
+    } while (b<=5);
    
+Functions (7 Questions);
+
+Ans:  Code ka reusable block jo specific kaam karta hai.isko ek kisem say mini programer bhi keh sakte hay jis may hum 
+    values ko +,-,*,/ kerte hai or kahin bhi call kerva sektay hai.
+      
+    function;is leye kerty hai take code ko read able kerva sektay hay.
+     bar bar same logic ko likhne ki kioe zaroret nahi.
+     code reusable hota hay.
+
+     Functions kab aur kahan use hote hain?
+     *jab bar bar same kam kerna ho 
+     *data ko proces kerwana ho 
+     *calculation,vadation,API call kerwani ho. 
+
+     simple function
+      function name (){
+      document.write("Arslan")
+      }
+   FUNCTION WITH PERAMITER 
+               function name (arslan,nasir,ahmad){
+               console.log ("may"+arslan+"bhai"+nasir)     
+                } 
+              Arslan("umer","younger-brother")
+
+    FUNCTION with arrow single line function 
+             console.log(multiply(2, 5)); 
    
+ 6. Normal function define karo jo 2 numbers ka sum return kare.
+ Ans: 
+      function addition (a,b){
+      return a*b;
+      }
+      
+      console.log(addition(5,3)); 
+      output (15)
+7. Arrow function likho jo kisi string ko uppercase kare.
+Ans:  FUNCTION with arrow single line function 
+            const multiply = (x, y) => x * y;
+             console.log(multiply(2, 3));  
+             output (6);
+
+8. Anonymous function ka example do jo setTimeout me use ho.
+Ans: setTime ( function (){
+   cosole.log("Comback after two houre");
+   });
    
+9. Function me parameter aur return ka example do.
+Ans: function name (arslan,nasir,ahmad){
+      console.log ("may"+arslan+"bhai"+nasir)     
+       } 
+      Arslan("umer","younger-brother")
    
+10. Function ke andar loop ka example do (1 se 10 print)   
+Ans: 
+   fonction numder (){
+   for (i=1; i<=10;i++){
+   documat.write("<br>"+i);
+   }
+     }
+   number();
    
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
+11. Function ke andar nested if else ka example do (marks grading system).
+Ans: 
+
+  fonction M (){
+   if (marks>=0 && marks <=100){
+      if(marks >=80){
+      document.write("Grade:A")
+      }
+
+   else if (marks >=60){
+   document.write("Grade : B")
+   }
+   else if (marks >=40){
+   document.write (""Grad : C")
+   }
+   else{ 
+   document.write (""fail try again")}
+   else{
+   document.write ("invalid marks")}
+   }
+  }
    
    
    
